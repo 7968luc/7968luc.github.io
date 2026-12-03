@@ -58,6 +58,12 @@ body {
 	font-size: 16px;
 	font-family: monospace; /* Request client to use default monospace font */
 }
+li {
+	background-color: black;
+	color: white;
+	font-size: 16px;
+	font-family: monospace; /* Request client to use default monospace font */
+}
 
 a {
 	color: green;
